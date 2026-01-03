@@ -1,0 +1,30 @@
+#include <iostream>
+using namespace std;
+
+
+
+// Algoritma Rekursif
+long long aritmatikaRekursif(int a, int b, int n) {
+    if (n == 1) {
+        return a; // base case
+    }
+    return aritmatikaRekursif(a, b, n - 1) + b;
+}
+
+int main() {
+    int a, b, n;
+
+    cout << "Masukkan suku pertama (a): ";
+    cin >> a;
+    cout << "Masukkan beda (b): ";
+    cin >> b;
+    cout << "Masukkan suku ke-n (n): ";
+    cin >> n;
+
+    cout << "\nHasil Perhitungan\n";
+
+    cout << "Suku ke-" << n << " (Rekursif): "
+         << aritmatikaRekursif(a, b, n) << endl;
+
+    return 0;
+}
